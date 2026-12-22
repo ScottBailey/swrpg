@@ -38,9 +38,13 @@ Smuggler: Charmer
 
 ### Talents
 
-| Talent      | Rank | Description |
-|-------------|------|-------------|
-| None yet... |      |             |
+| Tree    | Talent             | Rank | Description                                                                                                                                                                       |
+|---------|--------------------|------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Charmer | Smooth Talker      | 1    | When making deception checks, spend TRIUMPH to gain additional SUCCESS equal to rank.                                                                                             |
+|         | Inspiring Rhetoric | no   | Action: make an Average Leadership check. Each SUCCESS causes 1 ally in close range to recover 1 strain. Spend ADVANTAGE to cause 1 affected ally to recover 1 additional strain. |
+
+
+<div style="break-after: page"></div>
 
 ## Skills
 | Skill                | LVL | Base | C | S | Special |
@@ -57,7 +61,7 @@ Smuggler: Charmer
 | Leadership           | 1   | Pr   |   | X |         |
 | Mechanics            |     | Int  |   |   |         |
 | Medicine             |     | Int  |   |   |         |
-| Negotiation          |     | Pr   |   | X |         |
+| Negotiation          | 1   | Pr   |   | X |         |
 | Perception           | 1   | Cun  | X |   |         |
 | Piloting (planetary) |     | Ag   |   |   |         |
 | Piloting (space)     | 1   | Ag   | X |   |         |
@@ -87,7 +91,9 @@ Smuggler: Charmer
 | Warfare         |     | Int  |   |   |         |
 | Xenology        |     | Int  |   |   |         |
 
-### Equipment
+<div style="break-after: page"></div>
+
+## Equipment
 
 - Double sided Attendant's robes (flashy and muted)
 - Ceremonial cloth to drape over hands (and hide things) (aka a towel)
@@ -95,6 +101,15 @@ Smuggler: Charmer
 - Knife (+1,3)
 - Toothbrush
 
+## Contacts
+
+| Who   | Species  | Where    | What                                                                 |
+|-------|----------|----------|----------------------------------------------------------------------|
+| Bobby | Anzellan | Corellia | A ship mechanic willing to do _any_ job, without too many questions. |
+
+
+
+<div style="break-after: page"></div>
 
 ## Build worksheet
 
@@ -121,11 +136,15 @@ Smuggler: Charmer
 
 ### XP worksheet
 
-| xp  | remain | reason        |
-|-----|--------|---------------|
-| 110 | 110    | human initial |
-| 20  | 130    | obligation    |
-| -30 | 100    | cu to 3       |
-| -40 | 60     | cu to 4       |
-| -30 | 30     | pr to 3       |
-| -30 | 0      | ag to 3       |
+| xp  | remain | reason                     |
+|-----|--------|----------------------------|
+| 110 | 110    | human initial              |
+| 20  | 130    | obligation                 |
+| -30 | 100    | cu to 3                    |
+| -40 | 60     | cu to 4                    |
+| -30 | 30     | pr to 3                    |
+| -30 | 0      | ag to 3                    |
+| 15  | 15     | Session Zero XP            |
+| -5  | 10     | Negotiation 1              |
+| -5  | 5      | Talent: Smooth Talker      |
+| -5  | 0      | Talent: Inspiring Rhetoric |
