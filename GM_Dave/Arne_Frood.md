@@ -47,49 +47,49 @@ Smuggler: Charmer
 <div style="break-after: page"></div>
 
 ## Skills
-| Skill                | LVL | Base | C | S | Special |
-|----------------------|-----|------|---|---|---------|
-| Astrogation          | 1   | Int  |   |   |         |
-| Athletics            |     | Br   |   |   |         |
-| Charm                | 1   | Pr   |   | X |         |
-| Coercion             |     | Will |   |   |         |
-| Computers            | 1   | Int  |   |   |         |
-| Cool                 |     | Pr   |   | X |         |
-| Coordination         |     | Ag   | X |   |         |
-| Deception            | 1   | Cun  | X |   |         |
-| Discipline           |     | Will |   |   |         |
-| Leadership           | 1   | Pr   |   | X |         |
-| Mechanics            |     | Int  |   |   |         |
-| Medicine             |     | Int  |   |   |         |
-| Negotiation          | 1   | Pr   |   | X |         |
-| Perception           | 1   | Cun  | X |   |         |
-| Piloting (planetary) |     | Ag   |   |   |         |
-| Piloting (space)     | 1   | Ag   | X |   |         |
-| Resilience           |     | Br   |   |   |         |
-| Skulduggery          |     | Cun  | X |   |         |
-| Stealth              |     | Ag   |   |   |         |
-| Streetwise           | 1   | Cun  | X |   |         |
-| Survival             |     | Cun  |   |   |         |
-| Vigilance            |     | Will | X |   |         |
+| Skill                | LVL | Dice | Base | C | S | Special |
+|----------------------|-----|------|------|---|---|---------|
+| Astrogation          | 1   | 1+1  | Int  |   |   |         |
+| Athletics            |     | 2+0    | Br   |   |   |         |
+| Charm                | 1   | 2+1  | Pr   |   | X |         |
+| Coercion             |     | 2+0    | Will |   |   |         |
+| Computers            | 1   | 1+1  | Int  |   |   |         |
+| Cool                 |     | 3+0    | Pr   |   | X |         |
+| Coordination         |     | 3+0    | Ag   | X |   |         |
+| Deception            | 1   | 3+1  | Cun  | X |   |         |
+| Discipline           |     | 2+0    | Will |   |   |         |
+| Leadership           | 1   | 2+1  | Pr   |   | X |         |
+| Mechanics            |     | 2+0    | Int  |   |   |         |
+| Medicine             |     | 2+0    | Int  |   |   |         |
+| Negotiation          | 1   | 2+1  | Pr   |   | X |         |
+| Perception           | 1   | 3+1  | Cun  | X |   |         |
+| Piloting (planetary) |     | 3+0    | Ag   |   |   |         |
+| Piloting (space)     | 1   | 2+1  | Ag   | X |   |         |
+| Resilience           |     | 2+0    | Br   |   |   |         |
+| Skulduggery          |     | 4+0    | Cun  | X |   |         |
+| Stealth              |     | 3+0    | Ag   |   |   |         |
+| Streetwise           | 1   | 3+1  | Cun  | X |   |         |
+| Survival             |     | 4+0    | Cun  |   |   |         |
+| Vigilance            |     | 2+0    | Will | X |   |         |
 
-| Combat Skill   | LVL | Base | C | S | Special |
-|----------------|-----|------|---|---|---------|
-| Brawl          |     | Br   |   |   |         |
-| Melee          |     | Br   |   |   |         |
-| Lightsaber     |     |      |   |   |         |
-| Ranged (light) |     | Ag   |   |   |         |
-| Ranged (heavy) |     | Ag   |   |   |         |
+| Combat Skill   | LVL | Dice | Base | C | S | Special |
+|----------------|-----|------|------|---|---|---------|
+| Brawl          |     | 2+0  | Br   |   |   |         |
+| Melee          |     | 2+0  | Br   |   |   |         |
+| Lightsaber     |     | n/a  |      |   |   |         |
+| Ranged (light) |     | 3+0  | Ag   |   |   |         |
+| Ranged (heavy) |     | 3+0  | Ag   |   |   |         |
 
 
-| Knowledge Skill | LVL | Base | C | S | Special |
-|-----------------|-----|------|---|---|---------|
-| Core Worlds     |     | Int  |   |   |         |
-| Education       |     | Int  |   |   |         |
-| Lore            |     | Int  |   |   |         |
-| Outer Rim       |     | Int  |   |   |         |
-| Underworld      |     | Int  | X |   |         |
-| Warfare         |     | Int  |   |   |         |
-| Xenology        |     | Int  |   |   |         |
+| Knowledge Skill | LVL | Dice | Base | C | S | Special |
+|-----------------|-----|------|------|---|---|---------|
+| Core Worlds     |     | 2+0     | Int  |   |   |         |
+| Education       |     | 2+0     | Int  |   |   |         |
+| Lore            |     | 2+0     | Int  |   |   |         |
+| Outer Rim       |     | 2+0     | Int  |   |   |         |
+| Underworld      |     | 2+0     | Int  | X |   |         |
+| Warfare         |     | 2+0     | Int  |   |   |         |
+| Xenology        |     | 2+0     | Int  |   |   |         |
 
 <div style="break-after: page"></div>
 
