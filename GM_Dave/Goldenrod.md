@@ -45,7 +45,7 @@ Forward-mounted light laser cannons (Fire Arc Forward; Damage 6; Critical 3; Ran
 | credit cost       | hp cost | name                    | notes                                                                                                                     |
 |-------------------|---------|-------------------------|---------------------------------------------------------------------------------------------------------------------------|
 | 750               | 1       | Onboard Ammenities      | upgrades Charm, Deception, Negotiation when onboard once                                                                  |
-| 2000-3000 (est)   | 0       | Luxury Suite and loungs | One passenger compartment (and lounge?) upgraded to a luxury suite. Flavor only, no mechanical advantage.                 |
+| 2000-3000 (est)   | 0       | Luxury Suite and Lounge | One passenger compartment (and lounge?) upgraded to a luxury suite. Flavor only, no mechanical advantage.                 |
 | 3500 + mods: 6500 | 3       | Brig: 4 cells           | Four high security prisoner cells. (Base is 2 + 1 per mod. Assume 2 mods, but cold be more.)                              |
 | 1500 + mods: ?    | 0       | Security Measures       | Upgrade the difficulty of Computers and Skulduggery checks made to gain unauthorized access to the ship twice (2x!!). 2 mods: each adds 1 setback die |
 
